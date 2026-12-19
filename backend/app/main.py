@@ -8,10 +8,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 
 from app.db.session import get_db
-
+from app.api import auth, users
 
 app =FastAPI(title=settings.app_name)
-
+app.include_router(auth.router)
+app.include_router(users.router)
 
 @app.get("/")
 async def home():
