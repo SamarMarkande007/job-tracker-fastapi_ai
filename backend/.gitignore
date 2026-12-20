@@ -11,3 +11,4 @@ wheels/
 .env
 
 test_pydantic.py
+test_job_schemas.py
